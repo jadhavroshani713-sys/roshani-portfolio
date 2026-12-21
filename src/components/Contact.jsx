@@ -10,12 +10,15 @@ const empty = { name: '', email: '', subject: '', message: '' }
 export default function Contact() {
   const [v, setV] = useState(empty)
   const [errs, setErrs] = useState({})
-  const [status, setStatus] = useState('idle') // idle | loading | success | mailto | error | unconfigured
+  const [status, setStatus] = useState('idle')
+  const [errorMessage, setErrorMessage] = useState('')
   const [copiedKey, setCopiedKey] = useState('')
 
   const set = (k) => (e) => {
     setV({ ...v, [k]: e.target.value })
     if (errs[k]) setErrs({ ...errs, [k]: '' })
+    setStatus('idle')
+    setErrorMessage('')
   }
 
   const copyValue = async (key, text) => {
@@ -39,29 +42,29 @@ export default function Contact() {
     return e
   }
 
-  const buildMailto = (data) =>
-    `mailto:${p.email}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`From: ${data.name} (${data.email})\n\n${data.message}`)}`
-
   const submit = async (ev) => {
     ev.preventDefault()
     const e = validate(); setErrs(e)
-    if (Object.keys(e).length) return
+    if (Object.keys(e).length) {
+      setStatus('idle')
+      return
+    }
     if (!p.formEndpoint) {
-      if (p.email) {
-        window.location.href = buildMailto(v)
-        setStatus('mailto')
-        setV(empty)
-        return
-      }
       setStatus('unconfigured')
       return
     }
     setStatus('loading')
     try {
       const r = await fetch(p.formEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(v) })
-      if (!r.ok) throw new Error()
+      const result = await r.json().catch(() => ({}))
+      if (!r.ok || result?.ok !== true) {
+        throw new Error(result?.error || 'Your message was not sent. Please try again.')
+      }
       setStatus('success'); setV(empty)
-    } catch { setStatus('error') }
+    } catch (error) {
+      setErrorMessage(error instanceof Error ? error.message : 'Your message was not sent. Please try again.')
+      setStatus('error')
+    }
   }
 
   const field = (k, label, type = 'text') => (
@@ -142,22 +145,18 @@ export default function Contact() {
             </button>
             <div role="status" aria-live="polite">
               {status === 'success' && <p className="flex items-center gap-2 text-green-300"><CheckCircle2 size={18} /> Message sent. Thank you!</p>}
-              {status === 'mailto' && (
-                <p className="flex items-start gap-2 text-green-300">
-                  <CheckCircle2 size={18} className="mt-0.5 shrink-0" />
-                  <span>
-                    Opening your email app to send to{' '}
-                    <a className="underline" href={`mailto:${p.email}`}>{p.email}</a>. If it didn’t open, email me directly!
-                  </span>
+              {status === 'error' && (
+                <p className="flex items-start gap-2 text-red-300">
+                  <AlertCircle size={18} className="mt-0.5 shrink-0" />
+                  <span>{errorMessage} {p.email && <>You can also <a className="underline" href={`mailto:${p.email}`}>email me directly</a>.</>}</span>
                 </p>
               )}
-              {status === 'error' && <p className="flex items-center gap-2 text-red-300"><AlertCircle size={18} /> Your message wasn’t sent. Try again{p.email ? ' or email me directly' : ''}.</p>}
               {status === 'unconfigured' && (
                 <p className="flex items-start gap-2 text-amber-200">
                   <AlertCircle size={18} className="mt-0.5 shrink-0" />
                   <span>
-                    Direct messaging is not enabled yet. Please connect with me on{' '}
-                    <a className="text-accent underline" href={p.github} target="_blank" rel="noopener noreferrer">GitHub</a>.
+                    The contact service is not configured yet. Please email me directly at{' '}
+                    <a className="text-accent underline" href={`mailto:${p.email}`}>{p.email}</a>.
                   </span>
                 </p>
               )}

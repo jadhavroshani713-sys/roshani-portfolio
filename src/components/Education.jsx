@@ -31,15 +31,14 @@ export default function Education() {
           </dl>
         </Reveal>
         <Reveal delay={0.08}>
-          <ol className="relative space-y-5 border-l border-accent/30 pl-6">
-            {p.timeline.map((t, i) => (
+          <ul className="relative space-y-5 border-l border-accent/30 pl-6">
+            {p.timeline.map((t) => (
               <li key={t} className="relative">
                 <span aria-hidden className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-accent shadow-[0_0_12px_#A855F7]" />
-                <span className="text-sm text-muted">Stage {i + 1}</span>
                 <p className="font-medium">{t}</p>
               </li>
             ))}
-          </ol>
+          </ul>
         </Reveal>
       </div>
     </Section>

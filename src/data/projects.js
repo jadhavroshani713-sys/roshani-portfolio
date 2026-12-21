@@ -1,80 +1,51 @@
 export const categories = [
   'All',
-  'AI & ML',
   'Data Science',
-  'Python & Automation',
   'Social Impact',
+  'Web & Civic Tech',
 ]
 
 export const projects = [
   {
     title: 'Data Analysis Dashboard',
     description:
-      'Interactive analytics dashboard built to clean, explore, and visualize structured datasets for actionable insights.',
+      'Interactive CSV dashboard for exploring data, reviewing summary metrics and statistics, and creating visualizations.',
     category: 'Data Science',
-    tech: ['Python', 'Data Analysis', 'Excel', 'Pandas'],
+    tech: ['Python', 'Pandas', 'Matplotlib', 'Seaborn', 'Streamlit'],
     highlights: [
-      'Transforms raw tabular datasets into clear summary metrics and visual trends',
-      'Focuses on exploratory data analysis, data cleaning, and readable reporting',
+      'Loads a sample CSV dataset and displays summary metrics and data-quality information',
+      'Includes interactive data analysis, visualizations, and generated observations',
     ],
-    repo: 'https://github.com/jadhavroshani713-sys',
-    demo: '',
-    image: '',
+    repo: 'https://github.com/jadhavroshani713-sys/data-analysis-dashboard',
+    demo: 'https://jadhavroshani713-sys-data-analysis-dashboard-app-ysb6ba.streamlit.app/',
+    image: '/images/data-analysis-dashboard.png',
   },
   {
-    title: 'Voice-Activated Personal Assistant',
+    title: 'RiverGuard AI',
     description:
-      'Python-powered voice assistant capable of recognizing spoken commands and automating everyday desktop tasks.',
-    category: 'Python & Automation',
-    tech: ['Python', 'Speech Recognition', 'Automation'],
-    highlights: [
-      'Processes natural voice input to trigger quick searches, utilities, and responses',
-      'Modular Python architecture designed for adding custom voice commands',
-    ],
-    repo: 'https://github.com/jadhavroshani713-sys',
-    demo: '',
-    image: '',
-  },
-  {
-    title: 'AI-Based Message Notification Router',
-    description:
-      'Intelligent notification routing system that classifies incoming messages by priority and context using AI concepts.',
-    category: 'AI & ML',
-    tech: ['Python', 'AI / ML Basics', 'Classification'],
-    highlights: [
-      'Reduces notification noise by categorizing and routing alerts based on message intent',
-      'Applies foundational machine learning and rule-assisted text processing',
-    ],
-    repo: 'https://github.com/jadhavroshani713-sys',
-    demo: '',
-    image: '',
-  },
-  {
-    title: 'Public Grievance Tracking Platform (SIH Project)',
-    description:
-      'Smart India Hackathon (SIH) project designed to streamline citizen grievance submission, categorization, and status tracking.',
+      'Community river-monitoring platform for reporting pollution, coordinating cleanup drives, and tracking restoration activity.',
     category: 'Social Impact',
-    tech: ['Python', 'Problem Solving', 'System Design', 'SIH'],
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Gemini AI'],
     highlights: [
-      'Built for transparent tracking of public issues from submission to resolution',
-      'Structured workflow to help authorities prioritize and monitor open grievances',
+      'Supports pollution reports and community cleanup coordination',
+      'Tracks reports through cleanup and restoration workflows',
     ],
-    repo: 'https://github.com/jadhavroshani713-sys',
-    demo: '',
-    image: '',
+    repo: 'https://github.com/jadhavroshani713-sys/Rivergaurd--AI',
+    demo: 'https://riverguard-ai.vercel.app/',
+    image: '/images/riverguard-ai.png',
   },
   {
-    title: 'River Clean Drive Organization and Management System',
+    title: 'City Life Navigator',
     description:
-      'Coordination platform to plan river cleanup drives, manage volunteers, and track environmental restoration activities.',
-    category: 'Social Impact',
-    tech: ['Python', 'C++ / Logic', 'Planning & Design', 'Canva'],
+      'Interactive city navigation experience combining maps, local discovery, safety tools, and citizen-focused urban information.',
+    category: 'Web & Civic Tech',
+    tech: ['Interactive Maps', 'Urban Navigation', 'Safety Tools'],
     highlights: [
-      'Organizes volunteer schedules, cleanup zones, and drive updates in one place',
-      'Supports community-led environmental sustainability initiatives',
+      'Offers interactive map, food and stays, history, and safety views',
+      'Supports city selection for Pune, Mumbai, and Bengaluru',
     ],
-    repo: 'https://github.com/jadhavroshani713-sys',
-    demo: '',
-    image: '',
+    repo: 'https://github.com/jadhavroshani713-sys/prompt-war-dypcoei',
+    demo: 'https://prompt-war-dypcoei.vercel.app/',
+    image: '/images/city-life-navigator.png',
   },
 ]

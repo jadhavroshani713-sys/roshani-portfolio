@@ -1,17 +1,13 @@
 import { useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowDown, Download, Github, ExternalLink } from 'lucide-react'
+import { ArrowDown, Eye, Github, ExternalLink } from 'lucide-react'
 import { personalInfo as p, personalInfo } from '../data/personalInfo'
-import { useGithubRepos } from '../hooks/useGithubRepos'
-import { useResumeExists }  from '../hooks/useResumeExists'
 import SocialLinks from './SocialLinks'
 
 export default function Hero() {
   const reduce = useReducedMotion()
   const a = (d) => (reduce ? {} : { initial: { opacity: 0, y: 28 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.6, delay: d } })
   const av = p.availability
-  const resumeExists = useResumeExists(p.resumePath)
-  const { profile } = useGithubRepos(p.githubUser)
   const [avatarFailed, setAvatarFailed] = useState(false)
 
   return (
@@ -38,11 +34,9 @@ export default function Hero() {
                 <Github size={18} /> GitHub Profile <ExternalLink size={15} className="opacity-75" />
               </a>
             )}
-            {resumeExists ? (
-              <a href={p.resumePath} download="Roshani-Jadhao-Resume.pdf" className="btn btn-ghost"><Download size={18} /> Download Resume</a>
-            ) : (
-              <a href="#resume" className="btn btn-ghost"><Download size={18} /> View Resume</a>
-            )}
+            <a href={p.resumePath} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
+              <Eye size={18} /> View Resume
+            </a>
           </motion.div>
           <motion.div {...a(0.44)} className="mt-8"><SocialLinks showLabels /></motion.div>
         </div>

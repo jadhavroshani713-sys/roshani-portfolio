@@ -5,10 +5,10 @@ React + Vite + Tailwind CSS v4 + Framer Motion + Lucide icons.
 ## Edit your content
 | File | What to change |
 |---|---|
-| `src/data/personalInfo.js` | LinkedIn, email, availability badge, about text, education, achievements, form endpoint |
+| `src/data/personalInfo.js` | LinkedIn, email, availability badge, about text, education, achievements |
 | `src/data/skills.js` | Skill cards |
-| `src/data/projects.js` | Curated projects (live GitHub repos load automatically) |
-| `public/resume.pdf` | Your resume (**you must add this file**) |
+| `src/data/projects.js` | Featured projects, screenshots, and verified demo links |
+| `public/resume.pdf` | Professional, ATS-friendly resume PDF |
 | `public/images/` | Thumbnails and profile photo |
 
 Empty LinkedIn/email are hidden, not shown as broken links. The availability badge stays hidden until you set `availability.show: true`.
@@ -46,14 +46,14 @@ git push -u origin main
 
 CLI alternative: `npm i -g vercel && vercel --prod`.
 
-## Connect the contact form (it is NOT connected by default)
-Until you do this, the form validates input and tells the visitor nothing was sent.
-1. Create a free form at https://formspree.io (or similar) and copy the endpoint, e.g. `https://formspree.io/f/abcdwxyz`.
-2. Paste it into `formEndpoint` in `src/data/personalInfo.js`.
-3. Redeploy and send a test message. (EmailJS or a Vercel serverless function also work.)
+## Configure contact form delivery
+The form submits to the Vercel serverless function in `api/contact.js`, which sends mail through Resend. The API key is read only by the server; it is never bundled into frontend code.
+1. Create a Resend account and verify a sender domain.
+2. In Vercel **Project → Settings → Environment Variables**, set `RESEND_API_KEY`, `CONTACT_EMAIL` (the recipient), and `CONTACT_FROM` (a sender address on the verified domain).
+3. Redeploy and submit a test message from the live site. The form only shows success when Resend accepts the request; failures are reported with a direct email fallback.
+4. For local function testing, use `vercel dev` with the same variables stored in an ignored local environment file. Do not commit credentials.
 
 ## Notes
-- GitHub repos come from the public GitHub API (unauthenticated, rate-limited; an error state is shown if it fails).
-- The contribution graph is an image from ghchart.rshah.org built from your public data. PR and issue cards link to live GitHub searches, so no counts are invented.
+- Project thumbnails are screenshots of the linked public demos.
 - After deploying, add `og:url` and `og:image` to `index.html` for rich link previews.
 - Animations respect `prefers-reduced-motion`.

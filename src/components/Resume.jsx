@@ -3,11 +3,8 @@ import Section, { Reveal } from './Section'
 import { personalInfo as p } from '../data/personalInfo'
 import { skills } from '../data/skills'
 import { projects } from '../data/projects'
-import { useResumeExists } from '../hooks/useResumeExists'
 
 export default function Resume() {
-  const exists = useResumeExists(p.resumePath)
-
   return (
     <Section id="resume" title="Resume" subtitle="Live summary of my education, technical skills, projects, and certifications.">
       <Reveal className="glass p-6 sm:p-8">
@@ -20,16 +17,12 @@ export default function Resume() {
             <button type="button" onClick={() => window.print()} className="btn btn-primary !min-h-[40px] !px-4 text-sm">
               <Printer size={16} /> Print / Save PDF
             </button>
-            {exists && (
-              <>
-                <a href={p.resumePath} download="Roshani-Jadhao-Resume.pdf" className="btn btn-ghost !min-h-[40px] !px-4 text-sm">
-                  <Download size={16} /> Download PDF
-                </a>
-                <a href={p.resumePath} target="_blank" rel="noopener noreferrer" className="btn btn-ghost !min-h-[40px] !px-4 text-sm">
-                  <Eye size={16} /> View PDF
-                </a>
-              </>
-            )}
+            <a href={p.resumePath} download="Roshani-Jadhao-Resume.pdf" className="btn btn-ghost !min-h-[40px] !px-4 text-sm">
+              <Download size={16} /> Download PDF
+            </a>
+            <a href={p.resumePath} target="_blank" rel="noopener noreferrer" className="btn btn-ghost !min-h-[40px] !px-4 text-sm">
+              <Eye size={16} /> View PDF
+            </a>
           </div>
         </div>
 

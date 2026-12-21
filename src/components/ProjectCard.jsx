@@ -24,14 +24,16 @@ export default function ProjectCard({
   const updated = formatUpdated(updatedAt)
 
   return (
-    <motion.article whileHover={{ y: -6 }} className="glass flex h-full flex-col overflow-hidden">
-      {image ? (
-        <img src={image} alt={`${title} thumbnail`} loading="lazy" className="h-40 w-full object-cover" />
-      ) : (
-        <div aria-hidden className="grid h-40 place-items-center" style={{ background: 'linear-gradient(135deg, rgba(124,58,237,.45), rgba(21,16,32,.9))' }}>
-          <span className="grad-text font-display text-5xl font-extrabold">{title.slice(0, 2).toUpperCase()}</span>
-        </div>
-      )}
+    <motion.article whileHover={{ y: -6 }} className="glass group flex h-full flex-col overflow-hidden">
+      <div className="aspect-[16/10] w-full overflow-hidden bg-bg2">
+        <img
+          src={image}
+          alt={`${title} desktop interface`}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-start justify-between gap-3">
           <h3 className="break-words font-semibold">{title}</h3>

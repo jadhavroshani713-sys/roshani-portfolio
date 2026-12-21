@@ -27,7 +27,6 @@ export default function Footer() {
         <nav aria-label="Footer">
           <ul className="grid grid-cols-2 gap-x-8 gap-y-2 text-sm text-muted">
             {links.map(([id, l]) => <li key={id}><a className="hover:text-white" href={`#${id}`}>{l}</a></li>)}
-            <li><a className="hover:text-white" href="#opensource">Open Source</a></li>
           </ul>
         </nav>
         <a href="#home" className="btn btn-ghost self-start" aria-label="Back to top"><ArrowUp size={18} /> Back to top</a>

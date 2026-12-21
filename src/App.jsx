@@ -3,7 +3,6 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
-import GitHub from './components/GitHub'
 import Education from './components/Education'
 import Achievements from './components/Achievements'
 import Resume from './components/Resume'
@@ -21,7 +20,7 @@ export default function App() {
       </a>
       <Navbar />
       <main id="main-content">
-        <Hero /><About /><Skills /><Projects /><GitHub /><Education /><Achievements /><Resume /><Contact />
+        <Hero /><About /><Skills /><Projects /><Education /><Achievements /><Resume /><Contact />
       </main>
       <Footer />
     </>

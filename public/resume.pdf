@@ -1,0 +1,78 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4454 >>
+stream
+0.080 0.160 0.250 rg BT /F2 24.0 Tf 1 0 0 1 48.0 750.0 Tm (Roshani Jadhao) Tj ET
+0.160 0.300 0.430 rg BT /F2 10.2 Tf 1 0 0 1 48.0 730.0 Tm (B.Tech Artificial Intelligence & Data Science Student) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 48.0 715.0 Tm (Email: jadhavroshani713@gmail.com  |  GitHub: github.com/jadhavroshani713-sys) Tj ET
+0.530 0.630 0.710 RG 0.7 w 48 708.0 m 564 708.0 l S
+0.100 0.220 0.350 rg BT /F2 10.2 Tf 1 0 0 1 48.0 690.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.720 0.790 0.850 RG 0.7 w 48 685.0 m 564 685.0 l S
+0.120 0.160 0.230 rg BT /F1 9.2 Tf 1 0 0 1 48.0 672.0 Tm (Second-year B.Tech Artificial Intelligence and Data Science student building practical projects in Python, data) Tj ET
+0.120 0.160 0.230 rg BT /F1 9.2 Tf 1 0 0 1 48.0 660.0 Tm (analysis, and AI. Interested in developing useful, data-driven applications and strengthening software skills) Tj ET
+0.120 0.160 0.230 rg BT /F1 9.2 Tf 1 0 0 1 48.0 648.0 Tm (through hands-on work and continuous learning.) Tj ET
+0.100 0.220 0.350 rg BT /F2 10.2 Tf 1 0 0 1 48.0 626.0 Tm (TECHNICAL SKILLS) Tj ET
+0.720 0.790 0.850 RG 0.7 w 48 621.0 m 564 621.0 l S
+0.120 0.160 0.230 rg BT /F2 9.1 Tf 1 0 0 1 48.0 608.0 Tm (Programming:) Tj ET
+0.120 0.160 0.230 rg BT /F1 9.1 Tf 1 0 0 1 167.0 608.0 Tm (Python, C++) Tj ET
+0.120 0.160 0.230 rg BT /F2 9.1 Tf 1 0 0 1 48.0 596.0 Tm (Data:) Tj ET
+0.120 0.160 0.230 rg BT /F1 9.1 Tf 1 0 0 1 167.0 596.0 Tm (Data analysis, Excel, Pandas \(learning\), NumPy \(learning\)) Tj ET
+0.120 0.160 0.230 rg BT /F2 9.1 Tf 1 0 0 1 48.0 584.0 Tm (AI & Machine Learning:) Tj ET
+0.120 0.160 0.230 rg BT /F1 9.1 Tf 1 0 0 1 167.0 584.0 Tm (Artificial intelligence fundamentals, machine learning fundamentals, problem solving) Tj ET
+0.120 0.160 0.230 rg BT /F2 9.1 Tf 1 0 0 1 48.0 572.0 Tm (Tools:) Tj ET
+0.120 0.160 0.230 rg BT /F1 9.1 Tf 1 0 0 1 167.0 572.0 Tm (Git, GitHub, VS Code, Canva) Tj ET
+0.100 0.220 0.350 rg BT /F2 10.2 Tf 1 0 0 1 48.0 550.0 Tm (PROJECTS) Tj ET
+0.720 0.790 0.850 RG 0.7 w 48 545.0 m 564 545.0 l S
+0.120 0.180 0.250 rg BT /F2 9.4 Tf 1 0 0 1 48.0 532.0 Tm (Data Analysis Dashboard) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 58.0 520.0 Tm (Interactive CSV dashboard with dataset profiling, summary metrics, descriptive analysis, and data) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 58.0 509.0 Tm (visualizations. Built with Python, Pandas, Matplotlib, Seaborn, and Streamlit.) Tj ET
+0.120 0.180 0.250 rg BT /F2 9.4 Tf 1 0 0 1 48.0 495.0 Tm (RiverGuard AI) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 58.0 483.0 Tm (Community river-monitoring platform for pollution reports, cleanup coordination, and restoration tracking. Built) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 58.0 472.0 Tm (with React, Vite, Tailwind CSS, and Gemini AI.) Tj ET
+0.120 0.180 0.250 rg BT /F2 9.4 Tf 1 0 0 1 48.0 458.0 Tm (City Life Navigator) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 58.0 446.0 Tm (Interactive city experience featuring maps, local discovery, culture, and safety views for Pune, Mumbai, and) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 58.0 435.0 Tm (Bengaluru.) Tj ET
+0.100 0.220 0.350 rg BT /F2 10.2 Tf 1 0 0 1 48.0 411.0 Tm (EDUCATION) Tj ET
+0.720 0.790 0.850 RG 0.7 w 48 406.0 m 564 406.0 l S
+0.120 0.160 0.230 rg BT /F2 9.2 Tf 1 0 0 1 48.0 393.0 Tm (Bachelor of Technology \(B.Tech\), Artificial Intelligence & Data Science) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 48.0 381.0 Tm (Dr. D. Y. Patil College of Engineering & Innovation, Pune | Autonomous institute affiliated with Savitribai) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 48.0 370.0 Tm (Phule Pune University \(SPPU\) | Second Year) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 48.0 357.0 Tm (Relevant coursework: Python programming, C++ programming, data structures and algorithms, data analysis and) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.8 Tf 1 0 0 1 48.0 346.0 Tm (visualization, AI and machine learning basics.) Tj ET
+0.100 0.220 0.350 rg BT /F2 10.2 Tf 1 0 0 1 48.0 325.0 Tm (CERTIFICATIONS & ONGOING LEARNING) Tj ET
+0.720 0.790 0.850 RG 0.7 w 48 320.0 m 564 320.0 l S
+0.120 0.160 0.230 rg BT /F1 8.9 Tf 1 0 0 1 50.0 307.0 Tm (- Python for Data Science - NPTEL \(Completed\)) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.9 Tf 1 0 0 1 50.0 295.0 Tm (- AWS Cloud Practitioner Essentials - In progress) Tj ET
+0.120 0.160 0.230 rg BT /F1 8.9 Tf 1 0 0 1 50.0 283.0 Tm (- Microsoft Learn technical learning paths - Ongoing) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4961
+%%EOF

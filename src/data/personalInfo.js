@@ -22,8 +22,7 @@ export const personalInfo = {
       closed: 'Not available',
     },
   },
-  // Optional Formspree endpoint (e.g. 'https://formspree.io/f/xxxxxx'). When empty, the form composes an email to jadhavroshani713@gmail.com.
-  formEndpoint: '',
+  formEndpoint: '/api/contact',
   about: [
     'I am a second-year Bachelor of Technology (B.Tech) student specializing in Artificial Intelligence and Data Science (AI & DS) at Dr. D. Y. Patil College of Engineering & Innovation, Pune — an autonomous institute affiliated with Savitribai Phule Pune University (SPPU).',
     'I have a strong interest in technology, programming, Artificial Intelligence, Machine Learning, and Data Science, and I continuously sharpen my skills through coursework, certifications, and hands-on projects.',
